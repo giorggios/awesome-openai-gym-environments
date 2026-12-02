@@ -23,3 +23,5 @@ PyBullet versions of the OpenAI Gym environments such as ant, hopper, humanoid a
 
 * [gym-duckietown](https://github.com/duckietown/gym-duckietown): `Duckietown self-driving car simulator environments for OpenAI Gym`
 * [minerl](https://www.aicrowd.com/challenges/neurips-2019-minerl-competition): Find a diamond for in Minecraft for the MineRL NeurIPS 2019 challenge
+
+| [APITokens 算力中转站](https://v1.apitokens.market) | https://v1.apitokens.market/v1 | 兼容 Cursor/Cline/Cherry Studio/LobeChat，按量计费不过期，支持加密充值 | [实时监控](https://github.com/giorggios/apitokens-status) |
